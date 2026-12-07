@@ -30,6 +30,18 @@ Seguros **citando el artículo exacto**.
 - **CI/CD** con GitHub Actions: la evaluación funciona como test y la demo solo se publica
   si pasa.
 
+### 🧭 [tramitador-LangGraph](https://github.com/dmeridev/tramitador-LangGraph)
+
+Tramitador de siniestros con **LangChain** y **LangGraph**: del correo del asegurado a una
+propuesta razonada, que **aprueba o corrige una persona**. Datos inventados y normativa pública.
+
+- El LLM lee el correo y valora el evento con la normativa; las reglas de la póliza las aplica
+  el código.
+- Grafo con estado, bucles y **pausas para la revisión humana**, que se pueden reanudar otro día.
+- **Grafo frente a agente libre**, con los mismos 24 casos: 22 aciertos y ninguna decisión firme
+  equivocada, frente a 18 aciertos y 4 decisiones firmes equivocadas.
+- Reutiliza la búsqueda de consorcio-RAG. Tests y **CI** con GitHub Actions.
+
 ---
 
 ## 🇬🇧 English
@@ -56,6 +68,19 @@ article**. The interface and the documents are in Spanish.
 - **CI/CD** with GitHub Actions: the evaluation runs as a test, and the demo is only
   deployed when it passes.
 
+### 🧭 [tramitador-LangGraph](https://github.com/dmeridev/tramitador-LangGraph)
+
+An insurance claims handler built with **LangChain** and **LangGraph**: from the policyholder's
+email to a reasoned proposal that **a person approves or corrects**. Synthetic data, public
+regulations, in Spanish.
+
+- The LLM reads the email and assesses the event against the regulations; policy rules are
+  applied in code.
+- A stateful graph with loops and **human-in-the-loop pauses** that can be resumed days later.
+- **Graph vs. free-running agent** on the same 24 cases: 22 correct and no wrong firm decisions,
+  against 18 correct and 4 wrong firm decisions.
+- Reuses the search from consorcio-RAG. Tests and **CI** with GitHub Actions.
+
 ---
 
 ## 🛠️ Tecnologías · Tech stack
@@ -65,6 +90,8 @@ article**. The interface and the documents are in Spanish.
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
