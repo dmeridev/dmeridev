@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/davidmeridamesa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://consorcio-rag-7mdqdogulktgay6rkan6xf.streamlit.app/"><img src="https://img.shields.io/badge/Demo-consorcio--RAG-FF4B4B?logo=streamlit&logoColor=white" alt="Demo consorcio-RAG"></a>
+  <a href="https://tramitador-langgraph.streamlit.app/"><img src="https://img.shields.io/badge/Demo-tramitador--LangGraph-FF4B4B?logo=streamlit&logoColor=white" alt="Demo tramitador-LangGraph"></a>
 </p>
 <p align="center"><a href="#-español">🇪🇸 Español</a> · <a href="#-english">🇬🇧 English</a></p>
 
@@ -30,7 +31,7 @@ Seguros **citando el artículo exacto**.
 - **CI/CD** con GitHub Actions: la evaluación funciona como test y la demo solo se publica
   si pasa.
 
-### 🧭 [tramitador-LangGraph](https://github.com/dmeridev/tramitador-LangGraph)
+### 🧭 [tramitador-LangGraph](https://github.com/dmeridev/tramitador-LangGraph) · [▶ Demo](https://tramitador-langgraph.streamlit.app/)
 
 Tramitador de siniestros con **LangChain** y **LangGraph**: del correo del asegurado a una
 propuesta razonada, que **aprueba o corrige una persona**. Datos inventados y normativa pública.
@@ -68,7 +69,7 @@ article**. The interface and the documents are in Spanish.
 - **CI/CD** with GitHub Actions: the evaluation runs as a test, and the demo is only
   deployed when it passes.
 
-### 🧭 [tramitador-LangGraph](https://github.com/dmeridev/tramitador-LangGraph)
+### 🧭 [tramitador-LangGraph](https://github.com/dmeridev/tramitador-LangGraph) · [▶ Demo](https://tramitador-langgraph.streamlit.app/)
 
 An insurance claims handler built with **LangChain** and **LangGraph**: from the policyholder's
 email to a reasoned proposal that **a person approves or corrects**. Synthetic data, public
